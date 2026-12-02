@@ -12,6 +12,7 @@
 		03406B0A694AA7C4EB21F260 /* ArenaPhysicsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213F6320EB5AA67FFEEE80C3 /* ArenaPhysicsTests.swift */; };
 		05EB0D47C5F6372D9729051A /* AppUpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05BB6955DF02A35FFC8C6804 /* AppUpdateChecker.swift */; };
 		077E31AEAA3268F71CF606CB /* Hulls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828D26A07A966607CF8F1287 /* Hulls.swift */; };
+		0859ABB972DE3731C633DE33 /* TwoEngineLoopbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8682F39FEB16CC182B82CC76 /* TwoEngineLoopbackTests.swift */; };
 		09E818A0C9C2C4C19DA6EC58 /* AppUpdateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FD145D0ED43A75FA88E7C /* AppUpdateTests.swift */; };
 		0B193428AC54E680033CB925 /* thrusterOrange.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 74D566EA36DAAD4C2B0EC296 /* thrusterOrange.mp3 */; };
 		0E4F35B9E15BE39946916228 /* HullCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58E740EBB8FA29E6C035D7C6 /* HullCatalogTests.swift */; };
@@ -98,6 +99,7 @@
 		AB304B77604D155C20139980 /* SimulationMotionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 384F8B29DCAE339F1B2CA389 /* SimulationMotionTests.swift */; };
 		ACF6DC617500AF740FD3C27F /* FlightTuningTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5211B3B5D2863EC2D8B8BD32 /* FlightTuningTests.swift */; };
 		B3B59A8989F3D6AD990EED59 /* FlightControlMappingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FA25F731B27167B3E88595B /* FlightControlMappingTests.swift */; };
+		B461B2273A54AF90C7559A78 /* NetSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74960F9151B425ABE68E02D4 /* NetSync.swift */; };
 		B4C588645F32130C5896505D /* TrackTuning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0229900C8172E2E47EE8513F /* TrackTuning.swift */; };
 		B7FEFEAFECBEAD002D3FDA7D /* PerformanceAndSoakTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3121E085F54B95A626A7D456 /* PerformanceAndSoakTests.swift */; };
 		BBAB0DC9D3E3338A97BB6A15 /* GuestPrediction.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E0D253FE310DD9B613C53A /* GuestPrediction.swift */; };
@@ -260,6 +262,7 @@
 		6A89AE44E2F19595442A144C /* SeatReturn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatReturn.swift; sourceTree = "<group>"; };
 		6E4EF5ECF3BE454FA85E66BB /* WireProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireProtocolTests.swift; sourceTree = "<group>"; };
 		6E6C209D8015028776DDD2A2 /* MatchRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRules.swift; sourceTree = "<group>"; };
+		74960F9151B425ABE68E02D4 /* NetSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetSync.swift; sourceTree = "<group>"; };
 		74D566EA36DAAD4C2B0EC296 /* thrusterOrange.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = thrusterOrange.mp3; sourceTree = "<group>"; };
 		781BD009F12739EA0ADD6072 /* StatsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsViews.swift; sourceTree = "<group>"; };
 		794C985F3FD47734171DEA80 /* GuestIngressStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuestIngressStats.swift; sourceTree = "<group>"; };
@@ -269,6 +272,7 @@
 		83B5B036B05BB77B56B2A866 /* OnlineMatchCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineMatchCoordinator.swift; sourceTree = "<group>"; };
 		84352B3F6DCACAAA90DCD3BF /* tractorHum.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tractorHum.wav; sourceTree = "<group>"; };
 		859573897DB0229481CD4EC8 /* KeyboardControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardControls.swift; sourceTree = "<group>"; };
+		8682F39FEB16CC182B82CC76 /* TwoEngineLoopbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwoEngineLoopbackTests.swift; sourceTree = "<group>"; };
 		8847B49FA60A3480960EF2FC /* MatchStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchStats.swift; sourceTree = "<group>"; };
 		8A13985871428AAA08F59FF4 /* OnlineSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineSessionTests.swift; sourceTree = "<group>"; };
 		8BC6ECC67ABFA9D6B090D577 /* CourtVariantTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtVariantTests.swift; sourceTree = "<group>"; };
@@ -397,6 +401,7 @@
 				6E6C209D8015028776DDD2A2 /* MatchRules.swift */,
 				8847B49FA60A3480960EF2FC /* MatchStats.swift */,
 				DBF5E91B39BF78BC48AAE5C2 /* Module.swift */,
+				74960F9151B425ABE68E02D4 /* NetSync.swift */,
 				495F3316EF4FC8274854838C /* OnlineDiagnosticsSnapshot.swift */,
 				E8675D87BC800DE3BD658AD5 /* OnlineFailureReason.swift */,
 				3D8FA1FFDE2557CC4E1D6BFD /* OnlineSessionStateMachine.swift */,
@@ -531,6 +536,7 @@
 				4D871F54459735F6332B8CFC /* StandingInviteTests.swift */,
 				8D596EF795D28C0B0DE3BE63 /* TrackTests.swift */,
 				FF892C2F78B1E1D131AA816C /* TractorBeamTests.swift */,
+				8682F39FEB16CC182B82CC76 /* TwoEngineLoopbackTests.swift */,
 				4405102C04B2CE798F18AD89 /* WarmupTests.swift */,
 				6E4EF5ECF3BE454FA85E66BB /* WireProtocolTests.swift */,
 			);
@@ -731,6 +737,7 @@
 				76C35341EAA8B9C83AEF7ACF /* MatchRules.swift in Sources */,
 				5FDBD922385FBE76ECC83174 /* MatchStats.swift in Sources */,
 				BBBA3565C6702D7A98DF61A9 /* Module.swift in Sources */,
+				B461B2273A54AF90C7559A78 /* NetSync.swift in Sources */,
 				E0D56F2F59ACC2894CB23766 /* OnlineDiagnosticsSnapshot.swift in Sources */,
 				FF566FF80493C069F905DC2F /* OnlineFailureReason.swift in Sources */,
 				9D8DA4EF2624796117169BDC /* OnlineSessionStateMachine.swift in Sources */,
@@ -828,6 +835,7 @@
 				A066040B06FC2311BADC3D11 /* StandingInviteTests.swift in Sources */,
 				5CFE9802DDCDDB3532906286 /* TrackTests.swift in Sources */,
 				31CD55BF79EEFC98208554A6 /* TractorBeamTests.swift in Sources */,
+				0859ABB972DE3731C633DE33 /* TwoEngineLoopbackTests.swift in Sources */,
 				3B74ECFE606D2D88E040D2E4 /* WarmupTests.swift in Sources */,
 				422A72D578214B36CEB54667 /* WireProtocolTests.swift in Sources */,
 			);
